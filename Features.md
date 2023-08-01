@@ -1,4 +1,4 @@
-Features
+# Features
 
 * Checking permanent string or regexp patterns on channels
 * Computing temporary patterns by itself
